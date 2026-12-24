@@ -72,11 +72,11 @@ public static class DebianBuildConfigHelper
             {
                 if (VersionHelper.IsPreview)
                 {
-                    lines[i] = "Icon=/opt/devtoys/devtoys/Icon-Windows-Linux-Preview.png";
+                    lines[i] = "Icon=/opt/devtoys/Icon-Windows-Linux-Preview.png";
                 }
                 else
                 {
-                    lines[i] = "Icon=/opt/devtoys/devtoys/Icon-Windows-Linux.png";
+                    lines[i] = "Icon=/opt/devtoys/Icon-Windows-Linux.png";
                 }
                 break;
             }
