@@ -22,7 +22,7 @@ sudo apt install ./artifact/{cpu}/devtoys_{version}.deb
 # or
 sudo dpkg -i ./artifact/{cpu}/devtoys_{version}.deb
 # verify it's install:
-ls -l /opt/devtoys/devtoys
+ls -l /opt/devtoys
 ls -l /usr/bin/{devtoys,DevToys}*
 
 # run
